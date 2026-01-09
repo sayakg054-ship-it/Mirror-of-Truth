@@ -1,0 +1,7 @@
+{
+  "name": "Mirror of Truth: Self-Esteem Internalizer",
+  "description": "A tool designed to fix biological negativity bias by helping users process compliments and rewrite their internal monologue using AI-driven internalization and visual self-reflection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
